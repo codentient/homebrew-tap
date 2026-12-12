@@ -5,21 +5,21 @@
 class Strata < Formula
   desc "Declarative schema alignment for SQL Server"
   homepage "https://github.com/codentient/strata"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0 with Commons Clause"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codentient/strata/releases/download/v0.1.0/strata_0.1.0_darwin_amd64.tar.gz"
-      sha256 "2dc70ec62a40300da2b9a02a72dcee47a05ab5563add5c8a744e7653e04d5b59"
+      url "https://github.com/codentient/strata/releases/download/v0.1.1/strata_0.1.1_darwin_amd64.tar.gz"
+      sha256 "84ddd306d3d255a174d757128773f9a7a0aa372303cb9d3951ec2fbd03591505"
 
       define_method(:install) do
         bin.install "strata"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codentient/strata/releases/download/v0.1.0/strata_0.1.0_darwin_arm64.tar.gz"
-      sha256 "de53d6dc4ed00c97063bf81835e60b18fa332bba0c1dac5ea4c7f104bc997d7f"
+      url "https://github.com/codentient/strata/releases/download/v0.1.1/strata_0.1.1_darwin_arm64.tar.gz"
+      sha256 "2d180bda802f4f0afa4b72fce86e4a1c7618fec8d9f0808318bf1b3f411cbb5f"
 
       define_method(:install) do
         bin.install "strata"
@@ -29,15 +29,15 @@ class Strata < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codentient/strata/releases/download/v0.1.0/strata_0.1.0_linux_amd64.tar.gz"
-      sha256 "bb541a29725802ec9f8c3d4f33270be7beecba68cff2413ad664b4b7acb30d03"
+      url "https://github.com/codentient/strata/releases/download/v0.1.1/strata_0.1.1_linux_amd64.tar.gz"
+      sha256 "46509e652073c05fc56c03002a2c5d6e15c14480c440772e32b78a89a6e21a6d"
       define_method(:install) do
         bin.install "strata"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codentient/strata/releases/download/v0.1.0/strata_0.1.0_linux_arm64.tar.gz"
-      sha256 "63c6d0de8cf9cb946a8f394b7f52f1e84faeab809ddc3faa5cd61411d3759cad"
+      url "https://github.com/codentient/strata/releases/download/v0.1.1/strata_0.1.1_linux_arm64.tar.gz"
+      sha256 "0b3ae48c36a399471c43fb358274df80411684a50387fac2bc13061f7880bf92"
       define_method(:install) do
         bin.install "strata"
       end
